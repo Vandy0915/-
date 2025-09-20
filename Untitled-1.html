@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <link href="styles/style.css" rel="stylesheet" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>first website</title>
+  </head>
+  <body>
+<h1>欢迎您，请登录</h1>
+<form>
+<div>
+<label for="username">账户</label>
+<input type="text" name="username" id="username" placeholder="请输入账户" required/><br><br>
+</div>
+<div>
+<label for="password">密码</label>
+<input type="password" name="password" id="password" placeholder="请输入密码" required/>
+<span id="showpassword">👁️</span>
+<br><br>
+</div>
+ <button type="button" id="denghu">登录</button>
+  <button type="button" id="zhuce">注册</button>
+</form>
+ <div id="message" class="message"></div>
+ <script src="scripts/main.js"></script>
+  </body>
+</html>
